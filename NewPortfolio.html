@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayush Kumar Jha – AI/ML Engineer</title>
+<meta name="description" content="AI/ML engineer building Agentic RAG and Generative AI systems. B.Tech CS, Manipal University Jaipur, class of 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1EFEA;--ink:#111111;--mute:#5B5B55;--ac:#2A3BFF;--hl:#FFE24A;--card:#FFFFFF;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F0F0E;--ink:#F1EFEA;--mute:#A3A39B;--ac:#8E9AFF;--hl:#FFE24A;--card:#1A1A18;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F0F0E;--ink:#F1EFEA;--mute:#A3A39B;--ac:#8E9AFF;--hl:#FFE24A;--card:#1A1A18;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.55 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;letter-spacing:.02em}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:2px solid var(--ink);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px;gap:12px}
+.brand{font-weight:800;text-decoration:none;font-size:19px;letter-spacing:-.01em}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none}nav a:hover{background:var(--hl);color:#111}
+#mode{font:inherit;background:none;color:var(--ink);border:2px solid var(--ink);padding:4px 10px;cursor:pointer}
+#mode:hover{background:var(--ink);color:var(--bg)}
+.hero{padding:64px 0 44px;display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:end}
+.kick{display:inline-block;border:2px solid var(--ink);padding:5px 12px;margin-bottom:26px}
+.kick:before{content:"";display:inline-block;width:9px;height:9px;background:var(--ac);margin-right:9px}
+h1{font-weight:800;font-size:clamp(46px,8.4vw,118px);line-height:.93;letter-spacing:-.045em}
+h1 mark{background:var(--hl);color:#111;padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1 .sq{color:var(--ac)}
+.lead{margin-top:28px;max-width:540px;color:var(--mute);font-size:19px}
+.card-id{border:2px solid var(--ink);background:var(--card);padding:22px;transform:rotate(2deg);box-shadow:8px 8px 0 var(--ink);justify-self:end;width:100%;max-width:330px}
+.card-id dt{color:var(--mute);margin-top:12px}.card-id dt:first-child{margin-top:0}
+.card-id dd{font-weight:600;font-size:19px}
+.card-id .stamp{display:inline-block;margin-top:16px;background:var(--ac);color:#fff;padding:3px 10px;transform:rotate(-3deg)}
+:root[data-theme="dark"] .card-id .stamp{color:#111}
+.tick{border-block:2px solid var(--ink);background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap}
+.tick div{display:inline-block;padding:12px 0;animation:m 34s linear infinite;font-weight:800;font-size:26px;letter-spacing:-.01em;text-transform:uppercase}
+.tick span{margin:0 22px;color:var(--hl)}
+@keyframes m{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tick div{animation:none}}
+section{padding:84px 0 0}
+.sh{display:flex;align-items:baseline;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+.sh h2{font-weight:800;font-size:clamp(34px,5.4vw,62px);letter-spacing:-.04em;line-height:1}
+.sh .mono{color:var(--ac)}
+.row{display:grid;grid-template-columns:70px 1.1fr 1.5fr 150px;gap:20px;padding:26px 14px;border-bottom:2px solid var(--ink);align-items:start;text-decoration:none;transition:background .15s,color .15s}
+.row:hover{background:var(--hl);color:#111}.row:hover .mono,.row:hover p{color:#111}
+.row .n{font-weight:800;font-size:30px;line-height:1;color:var(--ac)}.row:hover .n{color:#111}
+.row h3{font-weight:800;font-size:clamp(22px,2.6vw,32px);line-height:1.05;letter-spacing:-.025em}
+.row p{color:var(--mute)}.row .r{text-align:right}
+.tags{margin-top:10px;color:var(--mute)}
+.arrow{font-weight:800;display:inline-block;transition:transform .15s}.row:hover .arrow{transform:translate(4px,-4px)}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;padding-top:30px}
+.about p{font-size:clamp(21px,2.4vw,29px);line-height:1.3;letter-spacing:-.015em;font-weight:600}
+.about p+p{margin-top:18px;font-size:18px;font-weight:400;color:var(--mute);letter-spacing:0}
+table{border-collapse:collapse;width:100%}
+td{padding:11px 0;border-bottom:1px solid var(--ink);vertical-align:top}
+td:first-child{width:36%;color:var(--ac);padding-right:12px}
+.quote{margin-top:64px;border:2px solid var(--ink);background:var(--card);padding:30px 32px;box-shadow:8px 8px 0 var(--ac)}
+.quote b{font-size:clamp(20px,2.6vw,30px);line-height:1.2;letter-spacing:-.02em;font-weight:800;display:block;margin-top:8px}
+.also{margin-top:26px;color:var(--mute);line-height:2}
+.also a{margin-right:18px;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}.also a:hover{background:var(--hl);color:#111}
+#contact{padding-bottom:70px}
+.big{display:block;font-weight:800;font-size:clamp(26px,6.6vw,92px);letter-spacing:-.045em;line-height:1;text-decoration:none;margin:36px 0 30px;word-break:break-all}
+.big:hover{background:var(--hl);color:#111}
+.links{display:flex;gap:14px;flex-wrap:wrap}
+.links a{border:2px solid var(--ink);padding:10px 20px;text-decoration:none;font-weight:600;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.links a:hover{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink);background:var(--hl);color:#111}
+footer{border-top:2px solid var(--ink);padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));color:var(--mute)}
+.ph{width:100%;aspect-ratio:4/5;border:2px solid var(--ink);margin-bottom:16px;overflow:hidden;background:repeating-linear-gradient(45deg,var(--hl) 0 10px,transparent 10px 20px),var(--card);display:grid;place-items:center}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}.ph span{font-weight:800;font-size:64px;background:var(--bg);color:var(--ink);padding:0 14px;border:2px solid var(--ink)}
+.row ul{list-style:none;padding:0}.row li{position:relative;padding-left:18px;color:var(--mute);margin-bottom:7px}.row li:before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--ac)}.row:hover li{color:#111}.row:hover li:before{background:#111}
+.row.tall{grid-template-columns:70px 1fr 1.7fr 150px}
+.cert{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.cert span{border:2px solid var(--ink);padding:7px 14px;background:var(--card)}
+h3.sm{font-weight:800;font-size:22px;letter-spacing:-.02em;margin:34px 0 4px}
+@media(max-width:860px){.hero,.about{grid-template-columns:1fr}.card-id{justify-self:start;transform:rotate(1deg)}
+.row{grid-template-columns:44px 1fr;padding:22px 6px}.row .n{font-size:24px}.row>:nth-child(3){grid-column:2}.row .r{grid-column:2;text-align:left}
+nav{gap:9px;flex-wrap:wrap;justify-content:flex-end}#mode{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#top">Ayush Kumar Jha</a>
+<nav class="mono"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#about">About</a><a href="#contact">Contact</a><button id="mode" class="mono" aria-label="Switch theme">light / dark</button></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<span class="kick mono">Open to full-time roles · 2027</span>
+<h1>I build software that <mark>answers</mark> back<span class="sq">.</span></h1>
+<p class="lead">Final-year B.Tech Computer Science student (IoT &amp; Intelligent Systems) specializing in Generative AI and Machine Learning. I have built Agentic RAG platforms, RESTful APIs (Flask, FastAPI) and cloud-based ML pipelines on AWS for enterprise use cases, with 89.1%–96.61% model accuracy and a published research paper (IJAECS). Strong data structures and algorithms foundation (LeetCode).</p>
+</div>
+<div class="card-id"><div class="ph" id="ph"><img src="Photo..jpeg" alt="Ayush Kumar Jha"></div><dl class="mono" style="margin:0">
+<dt>NAME</dt><dd>Ayush Kumar Jha</dd>
+<dt>ROLE</dt><dd>AI/ML Engineer</dd>
+<dt>NOW</dt><dd>AI/ML Interned, LTM (LTIMindtree)</dd>
+<dt>STUDYING</dt><dd>B.Tech CS, Manipal Univ. Jaipur</dd>
+<dt>GRADUATING</dt><dd>2027</dd>
+</dl><span class="stamp mono">PUBLISHED · IJAECS</span></div>
+</div>
+
+<div class="tick" aria-hidden="true"><div>RAG <span>/</span> LangGraph <span>/</span> FastAPI <span>/</span> ChromaDB <span>/</span> TensorFlow <span>/</span> AWS <span>/</span> Python <span>/</span> LLMs <span>/</span> RAG <span>/</span> LangGraph <span>/</span> FastAPI <span>/</span> ChromaDB <span>/</span> TensorFlow <span>/</span> AWS <span>/</span> Python <span>/</span> LLMs <span>/</span> RAG <span>/</span> LangGraph <span>/</span> FastAPI <span>/</span> ChromaDB <span>/</span> TensorFlow <span>/</span> AWS <span>/</span> Python <span>/</span> LLMs <span>/</span> RAG <span>/</span> LangGraph <span>/</span> FastAPI <span>/</span> ChromaDB <span>/</span> TensorFlow <span>/</span> AWS <span>/</span> Python <span>/</span> LLMs <span>/</span></div></div>
+
+<div class="wrap">
+<section id="work">
+<div class="sh"><span class="mono">01</span><h2>Work</h2></div>
+<div class="row tall"><span class="n">01</span><div><h3>AI/ML Intern<br>LTM (LTIMindtree)</h3></div><ul><li>Built an Agentic RAG document-intelligence platform using Flask REST APIs, Flask-CORS and Axios, enabling enterprise clients to securely query internal PDF knowledge bases in natural language.</li><li>Engineered a semantic retrieval pipeline with Sentence-Transformers (all-MiniLM-L6-v2) and the ChromaDB vector database, orchestrated through LangGraph with TinyLlama-1.1B-Chat to deliver context-aware answers for client-facing workflows.</li><li>Automated multi-stage PDF ingestion (PyPDF text extraction, cleaning, chunking, metadata generation), reducing manual effort in onboarding new client documents.</li></ul><div class="r mono">Jun – Nov 2026<br>Noida, Uttar Pradesh</div></div>
+<div class="row tall"><span class="n">02</span><div><h3>Cloud Engineer Intern<br>Axcess.io</h3></div><ul><li>Architected a real-time anomaly detection system on AWS using Random Forest, achieving 89.1% accuracy to support proactive infrastructure monitoring for enterprise clients.</li><li>Built an end-to-end machine learning pipeline covering feature engineering, model training and automated monitoring to improve reliability and uptime of client-facing cloud services.</li></ul><div class="r mono">Jun – Aug 2025<br>Bangalore</div></div>
+<div class="row tall"><span class="n">03</span><div><h3>AI &amp; ML Intern<br>Kie Square Analytics</h3></div><ul><li>Engineered predictive models for banking and energy sector clients using Python, scikit-learn and TensorFlow; improved accuracy through exploratory data analysis (EDA) and Randomized Search hyperparameter tuning to support data-driven decisions.</li></ul><div class="r mono">Dec 2024 – Jan 2025<br>Noida, Uttar Pradesh</div></div>
+</section>
+
+<section id="projects">
+<div class="sh"><span class="mono">02</span><h2>Projects</h2></div>
+<a class="row tall" href="https://github.com/i-ayush-jha/doc-intelligence-system" target="_blank" rel="noopener"><span class="n">01</span><div><h3>AI-Powered Document Intelligence System</h3><div class="tags mono">NotebookLM-inspired RAG platform<br>[Python] [FastAPI] [RAG] [ChromaDB]</div></div><ul><li>Developed a full-stack Generative AI application with FastAPI and Uvicorn, designed for enterprise use, to process PDF, DOCX, PPTX, Excel and JSON documents.</li><li>Built an API-first RAG pipeline using ChromaDB, Sentence-Transformers, OpenAI/Groq LLMs and prompt engineering to power semantic search, AI chat, summarization, quiz generation, visual diagrams, storyboards and document-to-video generation (Remotion, FFmpeg).</li></ul><div class="r mono">GitHub <span class="arrow">↗</span></div></a>
+<div class="row tall"><span class="n">02</span><div><h3>Pia – AI Voice Assistant</h3><div class="tags mono">[Python] [PyAutoGUI] [STT/TTS] [LLM]</div></div><ul><li>Built a voice-driven Windows automation assistant (speech-to-text, text-to-speech, LLM) integrating Spotify, Gmail and Google Calendar APIs and screen recording, using a modular PyGetWindow and Windows API architecture for system control.</li></ul><div class="r mono"><a href="https://github.com/i-ayush-jha/pia-assistant" target="_blank" rel="noopener" style="text-decoration:underline">GitHub ↗</a></div></div>
+<div class="row tall"><span class="n">03</span><div><h3>Parkinson's Disease Classification</h3><div class="tags mono">[TensorFlow] [CNN-BiLSTM-Attention]</div></div><ul><li>Built a hybrid CNN-BiLSTM-Attention deep learning model achieving 96.61% accuracy on biomedical voice data; applied AdamW optimizer, dropout regularization and attention mechanisms to reduce overfitting.</li></ul><div class="r mono"><a href="https://github.com/i-ayush-jha/Parkinsons_Detection" target="_blank" rel="noopener" style="text-decoration:underline">GitHub ↗</a></div></div>
+<div class="row tall"><span class="n">04</span><div><h3>Digital Krishi Officer</h3><div class="tags mono">[GenAI] [NLP]</div></div><ul><li>Conceptualized a Generative AI and NLP advisory system that lets farmers query agricultural issues in native languages, improving rural access to technical agricultural data.</li></ul><div class="r mono">Concept</div></div>
+<div class="row tall"><span class="n">05</span><div><h3>Multi-Agent Email Categorizer</h3><div class="tags mono">[Python] [Agentic AI]</div></div><ul><li>Multi-agent system that decides whether incoming content is a receipt, a bill, a normal message or an email, and routes each to the right category.</li></ul><div class="r mono"><a href="https://github.com/i-ayush-jha/muti_agent_system" target="_blank" rel="noopener" style="text-decoration:underline">GitHub ↗</a></div></div>
+<p class="also mono">ALSO ON GITHUB → <a href="https://github.com/i-ayush-jha/scada-cyberattack-detection" target="_blank" rel="noopener">scada-cyberattack-detection</a><a href="https://github.com/i-ayush-jha/spam_identification" target="_blank" rel="noopener">spam_identification</a></p>
+</section>
+
+<section id="leadership">
+<div class="sh"><span class="mono">03</span><h2>Research &amp; Leadership</h2></div>
+<div class="row tall"><span class="n">01</span><div><h3>Voice Gender Prediction<br>Research Paper</h3></div><ul><li>Authored “Random Forest Classifier for Acoustic Feature Based Gender Recognition in Speech” (IJAECS, Vol. 12, Issue 7); presented at the ARSSS Conference.</li></ul><div class="r mono">Jan 2026</div></div>
+<div class="row tall"><span class="n">02</span><div><h3>Smart India Hackathon (SIH) 2024<br>Team Leader, Team Booleans</h3></div><ul><li>Led a team to qualify the SIH 2024 internal round at Manipal University Jaipur (MUJ) on Sep 9, 2024 with an agri-tech solution; awarded a Pre-Incubation Letter by the E-Cell and MUJ.</li></ul><div class="r mono">Oct 2024</div></div>
+<div class="row tall"><span class="n">03</span><div><h3>IEEE Robotics Society, MUJ<br>Senior Coordinator, Corporate Affairs</h3></div><ul><li>Secured sponsorships and industry (B2B) partnerships to support large-scale technical events.</li></ul><div class="r mono">Jul 2024 – Mar 2025</div></div>
+<div class="row tall"><span class="n">04</span><div><h3>180 Degrees Consulting, MUJ<br>Marketing Head</h3></div><ul><li>Led event promotion and outreach; solved consulting cases using McKinsey 7S and SWOT frameworks.</li><li>Achievements: 1st Runner-Up (CrackNonTech), 3rd Place (Ace the Case, CONSILIUM 2024).</li></ul><div class="r mono">Jan – Dec 2024</div></div>
+</section>
+
+<section id="about">
+<div class="sh"><span class="mono">04</span><h2>About</h2></div>
+<div class="about">
+<div>
+<p>Final-year B.Tech Computer Science student (IoT &amp; Intelligent Systems) at Manipal University Jaipur, graduating in 2027.</p>
+<p>Specializing in Generative AI and Machine Learning, with a strong data structures and algorithms foundation (LeetCode).</p>
+<h3 class="sm">Education</h3>
+<table class="mono"><tr><td>2023 – PRESENT</td><td><b>Manipal University Jaipur (MUJ)</b>, Jaipur<br>B.Tech in Computer Science (IoT &amp; Intelligent Systems)</td></tr>
+<tr><td>2020 – 2022</td><td><b>D.A.V. Public School</b>, Delhi<br>Senior Secondary (CBSE), Science</td></tr></table>
+</div>
+<table class="mono">
+<tr><td>LANGUAGES</td><td>Python, Java, SQL</td></tr>
+<tr><td>GENERATIVE AI &amp; LLMS</td><td>Generative AI, RAG, Agentic RAG, LangGraph, Prompt Engineering, NLP, Semantic Search, Large Language Models (OpenAI/Groq API, TinyLlama-1.1B-Chat), Hugging Face Transformers, Sentence-Transformers (all-MiniLM-L6-v2)</td></tr>
+<tr><td>MACHINE LEARNING</td><td>Machine Learning, Deep Learning (CNN, BiLSTM, Attention), scikit-learn, TensorFlow, Random Forest, Feature Engineering, Data Preprocessing, EDA, Hyperparameter Tuning, Model Training &amp; Evaluation, Anomaly Detection</td></tr>
+<tr><td>FRAMEWORKS &amp; LIBRARIES</td><td>Flask, Flask-CORS, FastAPI, Uvicorn, Axios, PyAutoGUI, PyGetWindow, Remotion, FFmpeg</td></tr>
+<tr><td>DATA &amp; VECTOR DBS</td><td>ChromaDB (vector database), MySQL, pandas, openpyxl, PyMuPDF, PyPDF, python-docx, python-pptx</td></tr>
+<tr><td>CLOUD &amp; SYSTEMS</td><td>AWS, Azure Databricks, Cloud Deployment, RESTful APIs, Client-Server Architecture, Scalable System Design</td></tr>
+<tr><td>CORE CS</td><td>Data Structures &amp; Algorithms, Operating Systems, Computer Networking</td></tr>
+</table>
+</div>
+<h3 class="sm">Certifications</h3>
+<div class="cert mono"><span>Data Structures &amp; Algorithms in Java</span><span>Cisco Computer Networking</span><span>Equity &amp; Derivative Market Analyst</span><span>Cost Management &amp; Accounting</span></div>
+</section>
+
+<section id="contact">
+<div class="sh"><span class="mono">05</span><h2>Contact</h2></div>
+<a class="big" href="mailto:ayushkumaar.jha@gmail.com">ayushkumaar.jha@gmail.com</a>
+<!-- <p class="mono" style="margin-bottom:22px">+91 9821625346 · <a href="tel:+919821625346" style="text-decoration:underline">call</a></p> -->
+<div class="links"><a href="https://www.linkedin.com/in/i-ayush-jha/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/i-ayush-jha" target="_blank" rel="noopener">GitHub</a><a href="https://leetcode.com/u/i-ayush-jha/" target="_blank" rel="noopener">LeetCode</a></div>
+</section>
+</div>
+</main>
+<footer class="mono"><div class="wrap">© 2026 Ayush Kumar Jha</div></footer>
+
+<script>
+document.getElementById("mode").onclick=function(){var r=document.documentElement,c=r.getAttribute("data-theme");
+if(!c)c=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";r.setAttribute("data-theme",c==="dark"?"light":"dark")};
+</script>
+</body>
+</html>
